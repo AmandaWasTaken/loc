@@ -2,4 +2,3 @@ bin/*
 !bin/.gitkeep
 testdata/
 tests/
-**/*.sh
