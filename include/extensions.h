@@ -1,6 +1,8 @@
 #ifndef EXTENSIONS_H
 #define EXTENSIONS_H
 
+#include <stdlib.h>
+
 int sort_extensions(const char** exts, size_t n_extensions);
 
 // mucho texto

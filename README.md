@@ -12,7 +12,7 @@ With make:
     Full: `make install`   
 
 Without make:
-    `cc -o loc src/*.c`
+    `cc -o loc src/*.c include/*.h`
 
 --- 
 ## Note  
