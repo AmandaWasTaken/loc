@@ -153,7 +153,6 @@ static bool process_file(File_Context* ctx){
 		return false;
 	}
 
-	printf("Processing %s\n", ctx->filename);
 	while((read = getline(&line, &len, f)) != -1){
 		// Skip blank line
 		if((read == 0) || (read == 1 && line[0] == '\n')) continue;
